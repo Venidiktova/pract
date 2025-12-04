@@ -1,0 +1,5 @@
+{
+  "name": "web",
+  "cmd": "./payload",
+  "args": ["--workload","demo"]
+}

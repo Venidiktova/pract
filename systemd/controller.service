@@ -1,0 +1,11 @@
+[Unit]
+Description=cluster-demo controller
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/controller
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

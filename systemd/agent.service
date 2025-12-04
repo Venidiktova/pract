@@ -1,0 +1,11 @@
+[Unit]
+Description=cluster-demo agent
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/agent --controller http://127.0.0.1:8080 --port 9001 --node NODE_ID
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
